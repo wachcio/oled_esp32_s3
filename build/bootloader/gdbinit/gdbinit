@@ -1,0 +1,2 @@
+source /home/wachcio/esp/Projekty/oled_esp32/build/bootloader/gdbinit/symbols
+source /home/wachcio/esp/Projekty/oled_esp32/build/bootloader/gdbinit/connect
